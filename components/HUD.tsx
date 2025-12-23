@@ -6,11 +6,8 @@ interface HUDProps {
   loading: boolean;
 }
 
-// NOTE: Replace this URL with your direct MP3 link for "All I Want for Christmas Is You"
-// Currently using a royalty-free Christmas instrumental as a placeholder.
-const AUDIO_URL = "https://actions.google.com/sounds/v1/water/waves_crashing.ogg"; // Fallback sound or use a real christmas mp3 link here
-// Better Christmas Example (Kevin MacLeod - Jingle Bells):
-const CHRISTMAS_MUSIC = "https://upload.wikimedia.org/wikipedia/commons/e/e9/Jingle_Bells_%28Kevin_MacLeod%29_%28Source%29.oga";
+// Local MP3 placed in /public; served from the root path at runtime.
+const CHRISTMAS_MUSIC = "/All_I_Want_for_Christmas_Is_You.mp3";
 
 export const HUD: React.FC<HUDProps> = ({ gesture, loading }) => {
   const [isPlaying, setIsPlaying] = useState(false);
