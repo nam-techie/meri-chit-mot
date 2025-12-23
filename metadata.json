@@ -1,0 +1,7 @@
+{
+  "name": "Celestial Christmas Glow",
+  "description": "An interactive 3D particle experience where hand gestures transform a chaotic nebula into a sparkling Christmas tree.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
